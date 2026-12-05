@@ -1,0 +1,8 @@
+{
+  "name": "Rosh Factory — রস ফ্যাক্টরি",
+  "description": "বাংলাদেশের ঐতিহ্যবাহী খাঁটি খেজুরের গুড় — ঝোলা গুড়, পাটালি গুড়, দানাদার গুড় ও নলেন গুড়।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
